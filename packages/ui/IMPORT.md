@@ -86,3 +86,5 @@ No other file in the repo names these, so the import did not read them. If they 
 ## Gesso values kept
 
 Your styles set no value for these roles, so they keep Gesso's: `success-foreground`, `warning-foreground`, `chart-1`, `chart-2`, `chart-3`, `chart-4`, `chart-5`, `scrim`.
+
+These Gesso shades are still in `tokens/color.primitives.tokens.json`, because your styles have no shade by that name. Gesso's own roles and palette may point at them: `neutral.0`, `neutral.950`, `neutral.1000`, `amber.50`, `amber.100`, `amber.300`, `amber.500`, `amber.600`, `amber.700`, `amber.900`.
