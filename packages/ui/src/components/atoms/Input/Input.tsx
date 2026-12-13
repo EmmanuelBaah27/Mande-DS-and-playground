@@ -15,9 +15,9 @@ const inputVariants = cva(
           "focus-visible:border-border-strong",
         ],
         true: [
-          "border-danger-border",
-          "hover:border-danger",
-          "focus-visible:border-danger",
+          "border-red-300 dark:border-red-700",
+          "hover:border-destructive",
+          "focus-visible:border-destructive",
         ],
       },
       disabled: {
@@ -38,8 +38,8 @@ const inputVariants = cva(
         error: true,
         disabled: true,
         class: [
-          "border-danger-border",
-          "hover:border-danger-border",
+          "border-red-300 dark:border-red-700",
+          "hover:border-red-300 dark:hover:border-red-700",
           "focus:outline-none focus:ring-0 focus:ring-offset-0",
           "focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0",
           "focus-within:outline-none focus-within:ring-0 focus-within:ring-offset-0",

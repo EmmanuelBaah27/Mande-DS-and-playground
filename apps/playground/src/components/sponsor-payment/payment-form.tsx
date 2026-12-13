@@ -75,7 +75,7 @@ function FormField({
 
   return (
     <div className="flex flex-col gap-1">
-      <label className="text-base-regular text-text-tertiary" htmlFor={id}>
+      <label className="text-base-regular text-neutral-400" htmlFor={id}>
         {label}
       </label>
       <Input
@@ -93,7 +93,7 @@ function FormField({
         onChange={(event) => onChange(event.target.value)}
       />
       {error ? (
-        <p id={`${id}-error`} className="text-small-regular text-danger">
+        <p id={`${id}-error`} className="text-small-regular text-destructive">
           {error}
         </p>
       ) : helper ? (
@@ -192,7 +192,7 @@ export function PaymentForm({
           View payment details
         </Button>
         {showDetails ? (
-          <dl className="grid gap-3 rounded-4 border border-border-subtle bg-subtle p-4 text-base-regular">
+          <dl className="grid gap-3 rounded-4 border border-border-subtle bg-accent p-4 text-base-regular">
             <div className="flex justify-between gap-4">
               <dt className="text-muted-foreground">Amount</dt>
               <dd className="text-base-medium text-foreground">{price}</dd>
@@ -213,7 +213,7 @@ export function PaymentForm({
 
       <fieldset disabled={isProcessing}>
         <legend className="sr-only">Payment method</legend>
-        <div className="grid grid-cols-2 rounded-full bg-subtle p-1">
+        <div className="grid grid-cols-2 rounded-full bg-accent p-1">
           {([
             ["mobile-money", "Mobile money"],
             ["card", "Card"],
@@ -258,7 +258,7 @@ export function PaymentForm({
             ))}
           </div>
           {state.errors.provider ? (
-            <p className="mt-1 text-small-regular text-danger">{state.errors.provider}</p>
+            <p className="mt-1 text-small-regular text-destructive">{state.errors.provider}</p>
           ) : null}
         </fieldset>
       ) : null}
@@ -372,9 +372,9 @@ export function PaymentForm({
       </div>
 
       {state.formError ? (
-        <div className="rounded-3 border border-danger-border bg-danger-subtle p-3" role="alert">
-          <p className="text-base-medium text-danger">Payment didn&apos;t go through</p>
-          <p className="text-small-regular text-danger">
+        <div className="rounded-3 border border-red-300 dark:border-red-700 bg-destructive-subtle p-3" role="alert">
+          <p className="text-base-medium text-destructive">Payment didn&apos;t go through</p>
+          <p className="text-small-regular text-destructive">
             Nothing was charged. Check the details and try again.
           </p>
         </div>

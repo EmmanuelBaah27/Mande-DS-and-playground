@@ -32,10 +32,10 @@ const boxVariants = cva(
     "peer-disabled:border-border peer-disabled:bg-muted",
     "peer-checked:bg-foreground peer-checked:border-foreground",
     "peer-checked:[&_.check-icon]:opacity-100",
-    "peer-checked:peer-disabled:bg-disabled peer-checked:peer-disabled:border-disabled",
+    "peer-checked:peer-disabled:bg-neutral-200 dark:peer-checked:peer-disabled:bg-neutral-700 peer-checked:peer-disabled:border-neutral-200 dark:peer-checked:peer-disabled:border-neutral-700",
     "group-data-[indeterminate=true]:bg-foreground group-data-[indeterminate=true]:border-foreground",
     "group-data-[indeterminate=true]:[&_.minus-icon]:opacity-100",
-    "group-data-[indeterminate=true]:peer-disabled:bg-disabled group-data-[indeterminate=true]:peer-disabled:border-disabled",
+    "group-data-[indeterminate=true]:peer-disabled:bg-neutral-200 dark:peer-disabled:bg-neutral-700 group-data-[indeterminate=true]:peer-disabled:border-neutral-200 dark:peer-disabled:border-neutral-700",
   ],
   {
     variants: {
@@ -57,7 +57,7 @@ const CheckIcon = ({ size }: { size: "default" | "sm" }) => (
     viewBox="0 0 12 10"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    className="check-icon shrink-0 text-inverted-foreground absolute inset-0 m-auto opacity-0 group-data-[indeterminate=true]:opacity-0"
+    className="check-icon shrink-0 text-background absolute inset-0 m-auto opacity-0 group-data-[indeterminate=true]:opacity-0"
     aria-hidden
   >
     <path
@@ -77,7 +77,7 @@ const MinusIcon = ({ size }: { size: "default" | "sm" }) => (
     viewBox="0 0 10 2"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    className="minus-icon shrink-0 text-inverted-foreground absolute inset-0 m-auto opacity-0"
+    className="minus-icon shrink-0 text-background absolute inset-0 m-auto opacity-0"
     aria-hidden
   >
     <path

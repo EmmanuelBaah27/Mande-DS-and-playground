@@ -327,6 +327,23 @@
           }
         }
       },
+      "destructive-subtle": {
+        "$description": "A pale fill behind error messages.",
+        "$value": "{color.primitive.red.50}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use as the background of an error message or a destructive notice.",
+              "do": [
+                "Pair it with destructive text or an icon."
+              ],
+              "dont": [
+                "Use it for a destructive button. Use destructive for that."
+              ]
+            }
+          }
+        }
+      },
       "success": {
         "$description": "Successful outcome or positive status. Added by Gesso.",
         "$value": "{color.primitive.green.500}",
@@ -417,6 +434,42 @@
               ],
               "dont": [
                 "Use it for a field outline. Use input for that.",
+                "Use it for focus. Use ring for that."
+              ]
+            }
+          }
+        }
+      },
+      "border-subtle": {
+        "$description": "Quiet dividers inside a surface.",
+        "$value": "{color.primitive.neutral.a8}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for dividers that sit inside a card or list and should barely show.",
+              "do": [
+                "Use for rows in a list or sections inside a card."
+              ],
+              "dont": [
+                "Use it for the outline of a card. Use border for that.",
+                "Use it for a field outline. Use input for that."
+              ]
+            }
+          }
+        }
+      },
+      "border-strong": {
+        "$description": "Outlines that must stand out.",
+        "$value": "{color.primitive.neutral.300}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for an outline that needs more weight than border, such as a selected or emphasised surface.",
+              "do": [
+                "Use for a selected option or an outline on a busy background."
+              ],
+              "dont": [
+                "Use it for every outline. Use border for most.",
                 "Use it for focus. Use ring for that."
               ]
             }

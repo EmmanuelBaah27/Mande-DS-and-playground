@@ -140,7 +140,7 @@ export function ChipSelectGroup({
                     data-submit="true"
                     onMouseDown={(e) => e.preventDefault()}
                     onClick={commitDraft}
-                    className="flex-shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-background text-foreground border border-border hover:bg-subtle transition-colors"
+                    className="flex-shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-background text-foreground border border-border hover:bg-accent transition-colors"
                     aria-label="Confirm"
                   >
                     <Icon name="IconArrowRight" size={12} />

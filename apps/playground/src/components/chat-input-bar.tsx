@@ -29,7 +29,7 @@ export function ChatInputBar({
   }
 
   return (
-    <div className="px-4 pb-4 bg-subtle shrink-0">
+    <div className="px-4 pb-4 bg-accent shrink-0">
       <div className="max-w-3xl mx-auto">
         <ChatInput
           value={value}

@@ -595,14 +595,14 @@ function ChallengeCard({ challenge }: { challenge: ChallengeData }) {
         transition={springs.snappy}
         className={cn(
           "rounded-3 p-4",
-          isBlocked ? "border border-danger-border bg-danger-subtle" : "border border-warning-border bg-warning-subtle"
+          isBlocked ? "border border-red-300 dark:border-red-700 bg-destructive-subtle" : "border border-orange-300 dark:border-orange-700 bg-orange-50 dark:bg-orange-900"
         )}
       >
         <div className="flex items-center gap-2 mb-2">
           <span className={cn("text-small-medium px-2 py-0.5 rounded-1", challengeColors[challenge.type])}>
             {challengeLabels[challenge.type]}
           </span>
-          <span className={cn("text-small-medium", isBlocked ? "text-danger" : "text-warning")}>
+          <span className={cn("text-small-medium", isBlocked ? "text-destructive" : "text-warning")}>
             {isBlocked ? "Rewrite required" : "Revision needed"}
           </span>
         </div>
@@ -687,7 +687,7 @@ function MessageInput({
             </span>
           </div>
           {challengeError && (
-            <p className="text-small-regular text-danger mb-2">{challengeError}</p>
+            <p className="text-small-regular text-destructive mb-2">{challengeError}</p>
           )}
 
           {activeChallenge.inputType === "confirm" ? (

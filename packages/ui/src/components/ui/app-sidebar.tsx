@@ -71,7 +71,7 @@ export function SideNavItem({ label, icon, selected = false, onClick, className 
         "[transition:background-color_var(--duration-moderate)_var(--ease-out),color_var(--duration-moderate)_var(--ease-out)]",
         selected
           ? "bg-muted text-foreground"
-          : "bg-background text-muted-foreground hover:bg-subtle",
+          : "bg-background text-muted-foreground hover:bg-accent",
         className
       )}
     >
@@ -91,7 +91,7 @@ export function SideNavItem({ label, icon, selected = false, onClick, className 
       {!selected && (
         <span
           aria-hidden
-          className="pointer-events-none absolute right-0 inset-y-0 w-8 bg-gradient-to-l from-subtle to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-150"
+          className="pointer-events-none absolute right-0 inset-y-0 w-8 bg-gradient-to-l from-accent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-150"
         />
       )}
     </button>
@@ -116,7 +116,7 @@ export function SectionTitle({ label, defaultOpen = true, children }: SectionTit
         type="button"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className="inline-flex self-start max-w-full items-center gap-0.5 pl-2 pr-1 py-0.5 select-none text-left rounded-1 hover:bg-subtle [transition:background-color_150ms_ease]"
+        className="inline-flex self-start max-w-full items-center gap-0.5 pl-2 pr-1 py-0.5 select-none text-left rounded-1 hover:bg-accent [transition:background-color_150ms_ease]"
       >
         <span className="text-small-regular text-muted-foreground whitespace-nowrap overflow-hidden min-w-0">{label}</span>
         <motion.span
@@ -167,7 +167,7 @@ export function AccountSelector({ name, selected = false, onClick, className }: 
       className={cn(
         "inline-flex items-center gap-2 p-1 rounded-2 text-left",
         "[transition:background-color_var(--duration-moderate)_var(--ease-out)]",
-        selected ? "bg-muted" : "hover:bg-subtle",
+        selected ? "bg-muted" : "hover:bg-accent",
         className
       )}
     >
@@ -298,7 +298,7 @@ export function AppSidebar({
             type="button"
             onClick={onCollapse}
             aria-label="Collapse sidebar"
-            className="flex items-center justify-center p-1 rounded-2 text-muted-foreground hover:bg-subtle shrink-0 [transition:background-color_var(--duration-moderate)_var(--ease-out)]"
+            className="flex items-center justify-center p-1 rounded-2 text-muted-foreground hover:bg-accent shrink-0 [transition:background-color_var(--duration-moderate)_var(--ease-out)]"
           >
             <Icon name="IconSidebarSimpleLeftWide" size={20} fill="outlined" />
           </button>

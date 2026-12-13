@@ -120,7 +120,7 @@ export function AssessmentQuestionScreen({
                     "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                     isSelected
                       ? "border-neutral-400 bg-muted text-foreground text-base-medium"
-                      : "border-border bg-card text-foreground text-base-regular hover:bg-subtle hover:border-border-strong disabled:cursor-not-allowed"
+                      : "border-border bg-card text-foreground text-base-regular hover:bg-accent hover:border-border-strong disabled:cursor-not-allowed"
                   )}
                 >
                   {opt.icon != null && (
