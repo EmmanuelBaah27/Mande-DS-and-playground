@@ -1,0 +1,167 @@
+{
+  "radius": {
+    "$type": "dimension",
+    "$description": "Size steps (sm to 2xl) are fixed radii. Shape roles pick a step by job, and components use the roles. Nested radius follows outer radius minus inset.",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "theme-inline",
+          "prefix": "radius"
+        },
+        "title": "Radius",
+        "docs": {
+          "usage": "Fixed radius steps. Components use the shape roles, which point at these steps.",
+          "do": [
+            "Pick a shape role in a component.",
+            "Use outer radius minus inset for a nested corner."
+          ],
+          "dont": [
+            "Use a step directly in a component.",
+            "Add a step to hit one pixel value."
+          ]
+        }
+      }
+    },
+    "base": {
+      "$description": "Base radius, shadcn's --radius. radius-lg follows it.",
+      "$value": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "block": "root",
+            "name": "--radius"
+          },
+          "docs": {
+            "usage": "shadcn's --radius. Change it to round every component that follows radius-lg.",
+            "do": [
+              "Change this one value to make Gesso rounder or squarer."
+            ],
+            "dont": [
+              "Use it in a component. Use a shape role."
+            ]
+          }
+        }
+      }
+    },
+    "sm": {
+      "$description": "Small radius step (4px).",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$description": "Medium radius step (6px).",
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$description": "Large radius step. Follows radius.base.",
+      "$value": "{radius.base}"
+    },
+    "xl": {
+      "$description": "Extra-large radius step (12px).",
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "2xl": {
+      "$description": "Largest radius step (16px).",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "shape-control": {
+      "$description": "Buttons, toggles and other controls.",
+      "$value": "{radius.md}",
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for buttons, toggles and other controls.",
+            "do": [
+              "Use for every control so they match."
+            ],
+            "dont": [
+              "Round one button differently from the rest."
+            ]
+          }
+        }
+      }
+    },
+    "shape-field": {
+      "$description": "Text inputs and other fields.",
+      "$value": "{radius.md}",
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for text inputs, selects and other fields.",
+            "do": [
+              "Keep it equal to shape-control so fields and buttons line up."
+            ],
+            "dont": [
+              "Use a pill shape for fields."
+            ]
+          }
+        }
+      }
+    },
+    "shape-badge": {
+      "$description": "Badges and chips.",
+      "$value": "{radius.sm}",
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for badges and chips.",
+            "do": [
+              "Use for small labels."
+            ],
+            "dont": [
+              "Use for buttons."
+            ]
+          }
+        }
+      }
+    },
+    "shape-surface": {
+      "$description": "Cards and contained surfaces.",
+      "$value": "{radius.xl}",
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for cards and contained surfaces.",
+            "do": [
+              "Round a nested element by this radius minus the inset."
+            ],
+            "dont": [
+              "Use it for controls."
+            ]
+          }
+        }
+      }
+    },
+    "shape-overlay": {
+      "$description": "Dialogs, menus and popovers.",
+      "$value": "{radius.xl}",
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for dialogs, menus and popovers.",
+            "do": [
+              "Use for anything that floats above the page."
+            ],
+            "dont": [
+              "Use it for inline content."
+            ]
+          }
+        }
+      }
+    }
+  }
+}

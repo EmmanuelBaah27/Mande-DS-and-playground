@@ -1,0 +1,135 @@
+{
+  "duration": {
+    "$type": "duration",
+    "$description": "Motion stays under 300ms and respects reduced motion.",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "theme-inline",
+          "prefix": "transition-duration"
+        },
+        "title": "Durations"
+      }
+    },
+    "fast": {
+      "$description": "State changes such as hover and press.",
+      "$value": {
+        "value": 150,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for state changes, such as hover and press.",
+            "do": [
+              "Use for color and opacity changes."
+            ],
+            "dont": [
+              "Use it for large movements."
+            ],
+            "accessibility": "Respect prefers-reduced-motion."
+          }
+        }
+      }
+    },
+    "enter": {
+      "$description": "Something appearing, such as a dialog opening.",
+      "$value": {
+        "value": 200,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for something appearing, such as a dialog opening.",
+            "do": [
+              "Pair it with ease-out."
+            ],
+            "dont": [
+              "Go above 300ms."
+            ],
+            "accessibility": "With reduced motion, fade instead of moving."
+          }
+        }
+      }
+    },
+    "exit": {
+      "$description": "Something leaving, such as a dialog closing.",
+      "$value": {
+        "value": 150,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for something leaving, such as a dialog closing.",
+            "do": [
+              "Keep exits faster than entrances."
+            ],
+            "dont": [
+              "Delay the next action until the exit ends."
+            ],
+            "accessibility": "With reduced motion, fade instead of moving."
+          }
+        }
+      }
+    }
+  },
+  "ease": {
+    "$type": "cubicBezier",
+    "$description": "Named easing curves.",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "theme-inline",
+          "prefix": "ease"
+        },
+        "title": "Easing"
+      }
+    },
+    "out": {
+      "$description": "Fast start, long settle. Default for entering elements.",
+      "$value": [
+        0.23,
+        1,
+        0.32,
+        1
+      ],
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for elements entering or reacting to input.",
+            "do": [
+              "Use as the default curve."
+            ],
+            "dont": [
+              "Use it for something moving between two resting places."
+            ]
+          }
+        }
+      }
+    },
+    "in-out": {
+      "$description": "Moving between two resting positions.",
+      "$value": [
+        0.65,
+        0,
+        0.35,
+        1
+      ],
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for something moving between two resting positions, such as a sliding panel.",
+            "do": [
+              "Use for movement on screen."
+            ],
+            "dont": [
+              "Use it for elements entering."
+            ]
+          }
+        }
+      }
+    }
+  }
+}

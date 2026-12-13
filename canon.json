@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "designSystem": {
+    "path": "packages/ui",
+    "package": "@mande/ui"
+  },
+  "gesso": {
+    "version": "0.1.0",
+    "commit": "689254e612e714baa5c98766a7935be3b83c773e"
+  },
+  "imported": {
+    "report": "packages/ui/IMPORT.md"
+  }
+}

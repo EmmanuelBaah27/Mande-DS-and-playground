@@ -1,0 +1,116 @@
+{
+  "spacing": {
+    "$type": "dimension",
+    "$description": "Named geometry for controls and overlays. Everything else uses the 8px grid in GRID.md through Tailwind spacing steps.",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "theme-inline",
+          "prefix": "spacing"
+        },
+        "title": "Spacing"
+      }
+    },
+    "control-sm": {
+      "$description": "Small control height (32px).",
+      "$value": {
+        "value": 2,
+        "unit": "rem"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for the height of a small control in a dense toolbar or table.",
+            "do": [
+              "Use in dense layouts."
+            ],
+            "dont": [
+              "Use it for the main action on a page."
+            ],
+            "accessibility": "At 32px, keep at least 8px between targets so each is easy to hit."
+          }
+        }
+      }
+    },
+    "control": {
+      "$description": "Default control height (40px).",
+      "$value": {
+        "value": 2.5,
+        "unit": "rem"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for the default height of buttons and fields.",
+            "do": [
+              "Start every control here."
+            ],
+            "dont": [
+              "Mix heights in one row."
+            ]
+          }
+        }
+      }
+    },
+    "control-lg": {
+      "$description": "Large control height (48px).",
+      "$value": {
+        "value": 3,
+        "unit": "rem"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for the height of a large control, such as a main action on a sparse page.",
+            "do": [
+              "Use for touch-first layouts."
+            ],
+            "dont": [
+              "Use it in dense tables."
+            ]
+          }
+        }
+      }
+    },
+    "badge": {
+      "$description": "Badge height (24px).",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for the height of a badge.",
+            "do": [
+              "Use for every badge."
+            ],
+            "dont": [
+              "Use it for a clickable control."
+            ]
+          }
+        }
+      }
+    },
+    "dialog-max": {
+      "$description": "Widest a dialog may be.",
+      "$value": {
+        "value": 32,
+        "unit": "rem"
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for the widest a dialog may be.",
+            "do": [
+              "Let narrow screens shrink it."
+            ],
+            "dont": [
+              "Make a dialog wider for a long form. Use a page instead."
+            ]
+          }
+        }
+      }
+    }
+  }
+}

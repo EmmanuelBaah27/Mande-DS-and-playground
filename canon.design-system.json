@@ -1,0 +1,26 @@
+{
+  "$schema": "https://canon.dev/schemas/design-system.v1.json",
+  "version": 1,
+  "tokens": [
+    "packages/ui/tokens",
+    "packages/ui/gesso.resolver.json",
+    "packages/ui/src/tokens.css"
+  ],
+  "components": [
+    "packages/ui/src/components/ui"
+  ],
+  "rules": [
+    "packages/ui/DESIGN_SYSTEM.md",
+    "packages/ui/GRID.md",
+    "packages/ui/TASTE.md"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "validation": {
+    "hardcodedVisualValues": "approval",
+    "sharedComponentBypass": "approval",
+    "unknownBehavioralValues": "notice"
+  }
+}

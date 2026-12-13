@@ -1,0 +1,796 @@
+{
+  "color": {
+    "role": {
+      "$type": "color",
+      "$description": "Semantic color roles. The names are shadcn's, so a component added with shadcn works with no renaming. Gesso sets its own values and may add roles, but never renames a shadcn role. Pair every surface with its -foreground role.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "block": "theme",
+            "prefix": "color"
+          },
+          "title": "Color roles",
+          "docs": {
+            "usage": "Use a role for every color in a component.",
+            "do": [
+              "Pair each surface with its -foreground role."
+            ],
+            "dont": [
+              "Use primitives or raw colors in components."
+            ]
+          }
+        }
+      },
+      "background": {
+        "$description": "Base page surface.",
+        "$value": "{color.primitive.neutral.white}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the page behind everything else. Put text and icons on it in foreground.",
+              "do": [
+                "Pair it with foreground.",
+                "Put cards, popovers and fields on it."
+              ],
+              "dont": [
+                "Use it for text.",
+                "Swap it for a primitive or a raw color in a component."
+              ]
+            }
+          }
+        }
+      },
+      "foreground": {
+        "$description": "Default text and icons on the background.",
+        "$value": "{color.primitive.neutral.900}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for default text and icons on the background.",
+              "do": [
+                "Use for headings and body text.",
+                "Use muted-foreground for less important text."
+              ],
+              "dont": [
+                "Use it as a fill."
+              ],
+              "accessibility": "Keep 4.5:1 contrast with background in both themes."
+            }
+          }
+        }
+      },
+      "card": {
+        "$description": "Contained surface, such as a card.",
+        "$value": "{color.primitive.neutral.white}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the fill of a card or contained region. Put text and icons on it in card-foreground.",
+              "do": [
+                "Pair it with card-foreground.",
+                "Give a card that is a page region a heading."
+              ],
+              "dont": [
+                "Use it for text.",
+                "Swap it for a primitive or a raw color in a component."
+              ]
+            }
+          }
+        }
+      },
+      "card-foreground": {
+        "$description": "Text and icons on a card.",
+        "$value": "{color.primitive.neutral.900}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the card fill.",
+              "do": [
+                "Use it only on card.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against card in light and dark."
+            }
+          }
+        }
+      },
+      "popover": {
+        "$description": "Floating surface, such as a dialog, menu or popover.",
+        "$value": "{color.primitive.neutral.white}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the fill of something that floats above the page, such as a menu or dialog. Put text and icons on it in popover-foreground.",
+              "do": [
+                "Pair it with popover-foreground.",
+                "Pair it with shadow-lg so it reads as floating."
+              ],
+              "dont": [
+                "Use it for text.",
+                "Swap it for a primitive or a raw color in a component."
+              ]
+            }
+          }
+        }
+      },
+      "popover-foreground": {
+        "$description": "Text and icons on a floating surface.",
+        "$value": "{color.primitive.neutral.900}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the popover fill.",
+              "do": [
+                "Use it only on popover.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against popover in light and dark."
+            }
+          }
+        }
+      },
+      "primary": {
+        "$description": "Main action fill, such as the main button on a page.",
+        "$value": "{color.primitive.lime.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the one main action on a page or dialog, such as Save.",
+              "do": [
+                "Use for one action per view.",
+                "Pair it with primary-foreground."
+              ],
+              "dont": [
+                "Use it for several actions side by side.",
+                "Use it for decoration."
+              ]
+            }
+          }
+        }
+      },
+      "primary-foreground": {
+        "$description": "Text and icons on the primary fill.",
+        "$value": "{color.primitive.neutral.900}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the primary fill.",
+              "do": [
+                "Use it only on primary.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against primary in light and dark."
+            }
+          }
+        }
+      },
+      "secondary": {
+        "$description": "Fill for a lower-priority action.",
+        "$value": "{color.primitive.neutral.100}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for an action next to the primary one, such as Cancel.",
+              "do": [
+                "Pair it with secondary-foreground."
+              ],
+              "dont": [
+                "Use it for the main action."
+              ]
+            }
+          }
+        }
+      },
+      "secondary-foreground": {
+        "$description": "Text and icons on the secondary fill.",
+        "$value": "{color.primitive.neutral.900}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the secondary fill.",
+              "do": [
+                "Use it only on secondary.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against secondary in light and dark."
+            }
+          }
+        }
+      },
+      "muted": {
+        "$description": "Subtle background fill, such as a disabled field or a quiet badge.",
+        "$value": "{color.primitive.neutral.100}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for a quiet fill, such as a disabled field, a quiet badge or a table header.",
+              "do": [
+                "Pair it with muted-foreground or foreground."
+              ],
+              "dont": [
+                "Use it to show the item under the pointer. Use accent for that."
+              ]
+            }
+          }
+        }
+      },
+      "muted-foreground": {
+        "$description": "Secondary text and icons, such as descriptions and placeholders.",
+        "$value": "{color.primitive.neutral.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for secondary text, such as descriptions, placeholders and helper text.",
+              "do": [
+                "Use for text that supports the main text."
+              ],
+              "dont": [
+                "Use for the only label of a control.",
+                "Use for error text."
+              ],
+              "accessibility": "Keep 4.5:1 contrast with background, card and muted in both themes."
+            }
+          }
+        }
+      },
+      "accent": {
+        "$description": "Fill for the item under the pointer or keyboard, such as a hovered ghost button or menu item.",
+        "$value": "{color.primitive.neutral.50}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the item under the pointer or keyboard, such as a hovered menu item or ghost button.",
+              "do": [
+                "Pair it with accent-foreground."
+              ],
+              "dont": [
+                "Use it for a resting state.",
+                "Use it to show the selected item alone."
+              ]
+            }
+          }
+        }
+      },
+      "accent-foreground": {
+        "$description": "Text and icons on the accent fill.",
+        "$value": "{color.primitive.neutral.900}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the accent fill.",
+              "do": [
+                "Use it only on accent.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against accent in light and dark."
+            }
+          }
+        }
+      },
+      "destructive": {
+        "$description": "Destructive actions and error text and outlines.",
+        "$value": "{color.primitive.red.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for an action that deletes or cannot be undone, and for error text and outlines.",
+              "do": [
+                "Say what will happen in the button label, such as Delete project.",
+                "Pair the fill with destructive-foreground."
+              ],
+              "dont": [
+                "Use it for warnings. Use warning for those.",
+                "Show an error by color alone."
+              ],
+              "accessibility": "Add an icon or text with an error, so it does not rely on red."
+            }
+          }
+        }
+      },
+      "destructive-foreground": {
+        "$description": "Text and icons on the destructive fill. Added by Gesso. Dark text in the dark theme, where the fill is lighter.",
+        "$value": "{color.primitive.neutral.white}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the destructive fill.",
+              "do": [
+                "Use it only on destructive.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against destructive in light and dark."
+            }
+          }
+        }
+      },
+      "success": {
+        "$description": "Successful outcome or positive status. Added by Gesso.",
+        "$value": "{color.primitive.green.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for a successful outcome or a positive status, such as Saved or Active.",
+              "do": [
+                "Pair the fill with success-foreground.",
+                "Add text that says what succeeded."
+              ],
+              "dont": [
+                "Use it for a main action."
+              ],
+              "accessibility": "Do not show success by color alone."
+            }
+          }
+        }
+      },
+      "success-foreground": {
+        "$description": "Text and icons on the success fill. Added by Gesso.",
+        "$value": "{color.primitive.neutral.0}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the success fill.",
+              "do": [
+                "Use it only on success.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against success in light and dark."
+            }
+          }
+        }
+      },
+      "warning": {
+        "$description": "A condition that needs attention. Added by Gesso.",
+        "$value": "{color.primitive.orange.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for a condition that needs attention but is not an error yet.",
+              "do": [
+                "Pair the fill with warning-foreground.",
+                "Say what the person can do about it."
+              ],
+              "dont": [
+                "Use it for errors or destructive actions."
+              ],
+              "accessibility": "Do not show a warning by color alone."
+            }
+          }
+        }
+      },
+      "warning-foreground": {
+        "$description": "Text and icons on the warning fill. Added by Gesso.",
+        "$value": "{color.primitive.neutral.950}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the warning fill.",
+              "do": [
+                "Use it only on warning.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against warning in light and dark."
+            }
+          }
+        }
+      },
+      "border": {
+        "$description": "Outlines and dividers.",
+        "$value": "{color.primitive.neutral.200}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for outlines and dividers that separate content.",
+              "do": [
+                "Use for card outlines, dividers and table lines."
+              ],
+              "dont": [
+                "Use it for a field outline. Use input for that.",
+                "Use it for focus. Use ring for that."
+              ]
+            }
+          }
+        }
+      },
+      "input": {
+        "$description": "Outline of a field or outlined control. Meets 3:1 against the background and cards in both themes.",
+        "$value": "{color.primitive.neutral.200}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the outline of a field or an outlined control.",
+              "do": [
+                "Use for text inputs, selects, checkboxes and outline buttons."
+              ],
+              "dont": [
+                "Lighten it below 3:1. People need to find the field."
+              ],
+              "accessibility": "Keep 3:1 contrast against background and card in both themes (WCAG 1.4.11). A test checks it."
+            }
+          }
+        }
+      },
+      "ring": {
+        "$description": "Focus outline for keyboard focus. Dark enough to meet 3:1 against the background in both themes.",
+        "$value": "{color.primitive.neutral.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the keyboard focus outline.",
+              "do": [
+                "Show it on focus-visible for every control."
+              ],
+              "dont": [
+                "Remove or hide the focus outline.",
+                "Use it for hover."
+              ],
+              "accessibility": "Keep 3:1 contrast against background and card in both themes (WCAG 1.4.11). A test checks it."
+            }
+          }
+        }
+      },
+      "chart-1": {
+        "$description": "First data series in a chart.",
+        "$value": "{color.primitive.blue.600}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for series 1 in charts and data visuals.",
+              "do": [
+                "Assign series in order, chart-1 first.",
+                "Add a label, pattern or legend as well as the color."
+              ],
+              "dont": [
+                "Use it for interface state, such as errors or success.",
+                "Rely on color alone to tell series apart."
+              ],
+              "accessibility": "People who cannot tell these colors apart still need to read the chart. Label each series."
+            }
+          }
+        }
+      },
+      "chart-2": {
+        "$description": "Second data series in a chart.",
+        "$value": "{color.primitive.green.600}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for series 2 in charts and data visuals.",
+              "do": [
+                "Assign series in order, chart-1 first.",
+                "Add a label, pattern or legend as well as the color."
+              ],
+              "dont": [
+                "Use it for interface state, such as errors or success.",
+                "Rely on color alone to tell series apart."
+              ],
+              "accessibility": "People who cannot tell these colors apart still need to read the chart. Label each series."
+            }
+          }
+        }
+      },
+      "chart-3": {
+        "$description": "Third data series in a chart.",
+        "$value": "{color.primitive.amber.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for series 3 in charts and data visuals.",
+              "do": [
+                "Assign series in order, chart-1 first.",
+                "Add a label, pattern or legend as well as the color."
+              ],
+              "dont": [
+                "Use it for interface state, such as errors or success.",
+                "Rely on color alone to tell series apart."
+              ],
+              "accessibility": "People who cannot tell these colors apart still need to read the chart. Label each series."
+            }
+          }
+        }
+      },
+      "chart-4": {
+        "$description": "Fourth data series in a chart.",
+        "$value": "{color.primitive.red.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for series 4 in charts and data visuals.",
+              "do": [
+                "Assign series in order, chart-1 first.",
+                "Add a label, pattern or legend as well as the color."
+              ],
+              "dont": [
+                "Use it for interface state, such as errors or success.",
+                "Rely on color alone to tell series apart."
+              ],
+              "accessibility": "People who cannot tell these colors apart still need to read the chart. Label each series."
+            }
+          }
+        }
+      },
+      "chart-5": {
+        "$description": "Fifth data series in a chart.",
+        "$value": "{color.primitive.neutral.500}",
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for series 5 in charts and data visuals.",
+              "do": [
+                "Assign series in order, chart-1 first.",
+                "Add a label, pattern or legend as well as the color."
+              ],
+              "dont": [
+                "Use it for interface state, such as errors or success.",
+                "Rely on color alone to tell series apart."
+              ],
+              "accessibility": "People who cannot tell these colors apart still need to read the chart. Label each series."
+            }
+          }
+        }
+      },
+      "sidebar": {
+        "$description": "Sidebar surface.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.98,
+            0.98,
+            0.98
+          ]
+        },
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the fill of the app sidebar. Put text and icons on it in sidebar-foreground.",
+              "do": [
+                "Pair it with sidebar-foreground.",
+                "Change its value here to restyle every component that uses it."
+              ],
+              "dont": [
+                "Use it for text.",
+                "Swap it for a primitive or a raw color in a component."
+              ]
+            }
+          }
+        }
+      },
+      "sidebar-foreground": {
+        "$description": "Text and icons in the sidebar.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.247167,
+            0.247167,
+            0.274833
+          ]
+        },
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the sidebar fill.",
+              "do": [
+                "Use it only on sidebar.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against sidebar in light and dark."
+            }
+          }
+        }
+      },
+      "sidebar-primary": {
+        "$description": "Main action or current item fill in the sidebar.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0941,
+            0.0941,
+            0.1059
+          ]
+        },
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the current item or main action in the sidebar.",
+              "do": [
+                "Pair it with sidebar-primary-foreground."
+              ],
+              "dont": [
+                "Use it for more than one item at a time."
+              ]
+            }
+          }
+        }
+      },
+      "sidebar-primary-foreground": {
+        "$description": "Text and icons on the sidebar primary fill.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.98,
+            0.98,
+            0.98
+          ]
+        },
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the sidebar-primary fill.",
+              "do": [
+                "Use it only on sidebar-primary.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against sidebar-primary in light and dark."
+            }
+          }
+        }
+      },
+      "sidebar-accent": {
+        "$description": "Fill for the sidebar item under the pointer or keyboard.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.957032,
+            0.957032,
+            0.960968
+          ]
+        },
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the sidebar item under the pointer or keyboard.",
+              "do": [
+                "Pair it with sidebar-accent-foreground."
+              ],
+              "dont": [
+                "Use it for the current item. Use sidebar-primary for that."
+              ]
+            }
+          }
+        }
+      },
+      "sidebar-accent-foreground": {
+        "$description": "Text and icons on the sidebar accent fill.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0941,
+            0.0941,
+            0.1059
+          ]
+        },
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for text and icons on the sidebar-accent fill.",
+              "do": [
+                "Use it only on sidebar-accent.",
+                "Keep 4.5:1 contrast with its fill in both themes when you change it."
+              ],
+              "dont": [
+                "Use it on other surfaces.",
+                "Use it as a fill."
+              ],
+              "accessibility": "Text in this color must keep 4.5:1 contrast against sidebar-accent in light and dark."
+            }
+          }
+        }
+      },
+      "sidebar-border": {
+        "$description": "Outlines and dividers in the sidebar.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8983,
+            0.9061,
+            0.9217
+          ]
+        },
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for outlines and dividers in the sidebar.",
+              "do": [
+                "Use for the edge between the sidebar and the page."
+              ],
+              "dont": [
+                "Use it outside the sidebar."
+              ]
+            }
+          }
+        }
+      },
+      "sidebar-ring": {
+        "$description": "Focus outline in the sidebar.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.231376,
+            0.51001,
+            0.964624
+          ]
+        },
+        "$extensions": {
+          "dev.canon": {
+            "docs": {
+              "usage": "Use for the keyboard focus outline in the sidebar.",
+              "do": [
+                "Show it on focus-visible for every sidebar control."
+              ],
+              "dont": [
+                "Remove or hide it."
+              ],
+              "accessibility": "Keep 3:1 contrast against sidebar in both themes."
+            }
+          }
+        }
+      },
+      "scrim": {
+        "$description": "Dimmed layer behind a modal, such as a dialog. Added by Gesso.",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.5
+        },
+        "$extensions": {
+          "dev.canon": {
+            "alphaOf": "{color.primitive.neutral.1000}",
+            "docs": {
+              "usage": "Use for the dim layer behind a modal, such as a dialog.",
+              "do": [
+                "Cover the whole page behind the modal."
+              ],
+              "dont": [
+                "Use it as a surface or for text.",
+                "Stack two scrims."
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
