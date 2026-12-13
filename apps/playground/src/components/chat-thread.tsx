@@ -602,7 +602,7 @@ function ChallengeCard({ challenge }: { challenge: ChallengeData }) {
           <span className={cn("text-small-medium px-2 py-0.5 rounded-1", challengeColors[challenge.type])}>
             {challengeLabels[challenge.type]}
           </span>
-          <span className={cn("text-small-medium", isBlocked ? "text-destructive" : "text-warning")}>
+          <span className={cn("text-small-medium", isBlocked ? "text-destructive dark:text-red-400" : "text-warning")}>
             {isBlocked ? "Rewrite required" : "Revision needed"}
           </span>
         </div>
@@ -687,7 +687,7 @@ function MessageInput({
             </span>
           </div>
           {challengeError && (
-            <p className="text-small-regular text-destructive mb-2">{challengeError}</p>
+            <p className="text-small-regular text-destructive dark:text-red-400 mb-2">{challengeError}</p>
           )}
 
           {activeChallenge.inputType === "confirm" ? (

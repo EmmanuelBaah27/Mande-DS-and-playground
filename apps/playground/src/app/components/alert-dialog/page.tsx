@@ -54,7 +54,7 @@ export default function Page() {
             </AlertDialogHeader>
             <AlertDialogFooter>
               <AlertDialogCancel>Keep account</AlertDialogCancel>
-              <AlertDialogAction className="bg-destructive text-white hover:bg-destructive/90">
+              <AlertDialogAction className="bg-destructive dark:bg-red-400 text-white hover:bg-destructive/90 dark:hover:bg-red-400/90">
                 Delete permanently
               </AlertDialogAction>
             </AlertDialogFooter>

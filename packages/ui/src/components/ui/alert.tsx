@@ -11,7 +11,7 @@ const VARIANT_ICONS = {
   info:    { name: "IconCircleInfo",             className: "text-blue-500 dark:text-blue-400"        },
   success: { name: "IconCheckmark2Small",        className: "text-success"     },
   warning: { name: "IconExclamationTriangle",    className: "text-warning"     },
-  error:   { name: "IconExclamationCircleBold",  className: "text-destructive"      },
+  error:   { name: "IconExclamationCircleBold",  className: "text-destructive dark:text-red-400"      },
 } as const
 
 const alertVariants = cva(

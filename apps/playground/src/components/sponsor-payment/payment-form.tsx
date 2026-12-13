@@ -93,7 +93,7 @@ function FormField({
         onChange={(event) => onChange(event.target.value)}
       />
       {error ? (
-        <p id={`${id}-error`} className="text-small-regular text-destructive">
+        <p id={`${id}-error`} className="text-small-regular text-destructive dark:text-red-400">
           {error}
         </p>
       ) : helper ? (
@@ -258,7 +258,7 @@ export function PaymentForm({
             ))}
           </div>
           {state.errors.provider ? (
-            <p className="mt-1 text-small-regular text-destructive">{state.errors.provider}</p>
+            <p className="mt-1 text-small-regular text-destructive dark:text-red-400">{state.errors.provider}</p>
           ) : null}
         </fieldset>
       ) : null}
@@ -373,8 +373,8 @@ export function PaymentForm({
 
       {state.formError ? (
         <div className="rounded-3 border border-red-300 dark:border-red-700 bg-destructive-subtle p-3" role="alert">
-          <p className="text-base-medium text-destructive">Payment didn&apos;t go through</p>
-          <p className="text-small-regular text-destructive">
+          <p className="text-base-medium text-destructive dark:text-red-400">Payment didn&apos;t go through</p>
+          <p className="text-small-regular text-destructive dark:text-red-400">
             Nothing was charged. Check the details and try again.
           </p>
         </div>

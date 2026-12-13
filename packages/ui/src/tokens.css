@@ -329,8 +329,6 @@
   --color-muted-foreground: var(--primitive-neutral-400);
   --color-accent: var(--primitive-neutral-800);
   --color-accent-foreground: var(--primitive-neutral-50);
-  --color-destructive: var(--primitive-red-400);
-  --color-destructive-foreground: var(--primitive-neutral-950);
   --color-destructive-subtle: var(--primitive-red-900);
   --color-success: var(--primitive-green-400);
   --color-success-foreground: var(--primitive-neutral-950);

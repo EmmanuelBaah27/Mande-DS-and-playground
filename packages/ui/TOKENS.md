@@ -24,8 +24,8 @@ Semantic color roles. The names are shadcn's, so a component added with shadcn w
 | `color-muted-foreground` | `primitive-neutral-500` | `primitive-neutral-400` | Secondary text and icons, such as descriptions and placeholders. |
 | `color-accent` | `primitive-neutral-50` | `primitive-neutral-800` | Fill for the item under the pointer or keyboard, such as a hovered ghost button or menu item. |
 | `color-accent-foreground` | `primitive-neutral-900` | `primitive-neutral-50` | Text and icons on the accent fill. |
-| `color-destructive` | `primitive-red-500` | `primitive-red-400` | Destructive actions and error text and outlines. |
-| `color-destructive-foreground` | `primitive-neutral-white` | `primitive-neutral-950` | Text and icons on the destructive fill. Added by Gesso. Dark text in the dark theme, where the fill is lighter. |
+| `color-destructive` | `primitive-red-500` | `primitive-red-500` | Destructive actions and error text and outlines. |
+| `color-destructive-foreground` | `primitive-neutral-white` | `primitive-neutral-white` | Text and icons on the destructive fill. Added by Gesso. Dark text in the dark theme, where the fill is lighter. |
 | `color-destructive-subtle` | `primitive-red-50` | `primitive-red-900` | A pale fill behind error messages. |
 | `color-success` | `primitive-green-500` | `primitive-green-400` | Successful outcome or positive status. Added by Gesso. |
 | `color-success-foreground` | `primitive-neutral-0` | `primitive-neutral-950` | Text and icons on the success fill. Added by Gesso. |

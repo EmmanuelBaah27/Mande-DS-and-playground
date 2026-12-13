@@ -17,8 +17,8 @@ const inputVariants = cva(
         false: "",
         true: [
           "border-red-300 dark:border-red-700",
-          "hover:border-destructive",
-          "focus-visible:border-destructive",
+          "hover:border-destructive dark:hover:border-red-400",
+          "focus-visible:border-destructive dark:focus-visible:border-red-400",
         ],
       },
       disabled: {

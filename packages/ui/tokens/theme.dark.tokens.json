@@ -161,12 +161,6 @@
       },
       "destructive-subtle": {
         "$value": "{color.primitive.red.900}"
-      },
-      "destructive": {
-        "$value": "{color.primitive.red.400}"
-      },
-      "destructive-foreground": {
-        "$value": "{color.primitive.neutral.950}"
       }
     }
   },
