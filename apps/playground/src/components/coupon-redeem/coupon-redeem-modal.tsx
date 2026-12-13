@@ -116,7 +116,7 @@ export function CouponRedeemModal({
             if (e.key === "Enter") handleApply()
           }}
         />
-        {error && <p className="text-small-regular text-danger">{error}</p>}
+        {error && <p className="text-small-regular text-destructive dark:text-red-400">{error}</p>}
         <p className="text-small-regular text-neutral-400">
           Codes are case-insensitive. Each code can be used by one student.
         </p>

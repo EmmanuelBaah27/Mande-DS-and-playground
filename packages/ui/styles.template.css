@@ -1,0 +1,37 @@
+/* Gesso tokens for Tailwind v4. src/styles.css imports Tailwind and then this file. */
+
+@custom-variant dark (&:is(.dark *));
+
+/* Fixed values Tailwind inlines at build time: palette, radius, spacing, type, shadows and motion. */
+@theme inline {
+  /* @tokens theme-inline */
+}
+
+/* Color roles in the light theme. Dark values follow in .dark. */
+@theme {
+  /* @tokens theme */
+}
+
+:root {
+  /* @tokens root */
+}
+
+.dark {
+  /* @tokens dark */
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans antialiased;
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -8,10 +8,10 @@ import { Icon } from "./icon"
 
 const VARIANT_ICONS = {
   neutral: { name: "IconCircleInfo",             className: "text-neutral-500" },
-  info:    { name: "IconCircleInfo",             className: "text-info"        },
+  info:    { name: "IconCircleInfo",             className: "text-blue-500 dark:text-blue-400"        },
   success: { name: "IconCheckmark2Small",        className: "text-success"     },
   warning: { name: "IconExclamationTriangle",    className: "text-warning"     },
-  error:   { name: "IconExclamationCircleBold",  className: "text-danger"      },
+  error:   { name: "IconExclamationCircleBold",  className: "text-destructive dark:text-red-400"      },
 } as const
 
 const alertVariants = cva(
@@ -32,10 +32,10 @@ const alertVariants = cva(
     },
     compoundVariants: [
       { variant: "neutral", type: "background", class: "bg-neutral-100"    },
-      { variant: "info",    type: "background", class: "bg-info-subtle"   },
-      { variant: "success", type: "background", class: "bg-success-subtle"},
-      { variant: "warning", type: "background", class: "bg-warning-subtle"},
-      { variant: "error",   type: "background", class: "bg-danger-subtle" },
+      { variant: "info",    type: "background", class: "bg-blue-50 dark:bg-blue-900"   },
+      { variant: "success", type: "background", class: "bg-green-50 dark:bg-green-900"},
+      { variant: "warning", type: "background", class: "bg-orange-50 dark:bg-orange-900"},
+      { variant: "error",   type: "background", class: "bg-destructive-subtle" },
     ],
     defaultVariants: {
       variant: "neutral",

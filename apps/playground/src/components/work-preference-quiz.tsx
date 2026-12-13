@@ -75,7 +75,7 @@ export function WorkPreferenceResultScreen({
       initial={{ opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
       transition={springs.smooth}
-      className="min-h-dvh bg-subtle flex flex-col"
+      className="min-h-dvh bg-accent flex flex-col"
     >
       <OverlayHeader title="Work style assessment" onClose={onBackToChat} closeLabel="Close assessment" />
 

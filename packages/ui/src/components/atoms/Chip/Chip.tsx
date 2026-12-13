@@ -10,8 +10,8 @@ const chipVariants = cva(
     variants: {
       variant: {
         default:
-          "bg-background border-border text-foreground hover:bg-subtle",
-        selected: "bg-accent-subtle border-accent-border text-foreground",
+          "bg-background border-border text-foreground hover:bg-accent",
+        selected: "bg-teal-50 dark:bg-teal-900 border-teal-300 dark:border-teal-700 text-foreground",
       },
       size: {
         default:

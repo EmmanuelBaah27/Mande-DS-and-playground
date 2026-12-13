@@ -2,6 +2,9 @@
 
 @import "tw-animate-css";
 
+/* Color roles and palette come from Gesso's tokens (canon init, CAN-61). Edit tokens/, not these values. */
+@import "../tokens.css";
+
 /* ============================================================
    MANDE DESIGN SYSTEM — ALL TOKENS (SINGLE FILE)
    Colors in OKLCH, typography/spacing/radius in px
@@ -290,103 +293,11 @@
 }
 
 /* --------------------------------------------------------
-   STATUS COLOR UTILITIES
-   Kept outside @theme inline so var() references stay live
-   and pick up the .dark overrides at runtime.
-   -------------------------------------------------------- */
-@theme {
-  --color-info: var(--semantic-info-text);
-  --color-info-subtle: var(--semantic-info-bg-subtle);
-  --color-info-border: var(--semantic-info-border);
-
-  --color-success: var(--semantic-success-text);
-  --color-success-subtle: var(--semantic-success-bg-subtle);
-  --color-success-border: var(--semantic-success-border);
-
-  --color-warning: var(--semantic-warning-text);
-  --color-warning-subtle: var(--semantic-warning-bg-subtle);
-  --color-warning-border: var(--semantic-warning-border);
-}
-
-/* --------------------------------------------------------
-   SEMANTIC UTILITY COLORS (shadcn-compatible)
-   @theme inline keeps var() references live so dark mode
-   switching works at runtime. Generates TW utilities like
-   bg-primary, text-foreground, border-border, etc.
+   Color roles come from Gesso's tokens in ../tokens.css.
+   Only Mande's non-color theme values stay here.
    -------------------------------------------------------- */
 @theme inline {
-  --color-background: var(--semantic-neutral-bg);
-  --color-foreground: var(--semantic-neutral-text);
-
-  --color-muted: var(--semantic-neutral-bg-muted);
-  --color-muted-foreground: var(--semantic-neutral-text-secondary);
-
-  --color-popover: var(--semantic-surface-card);
-  --color-popover-foreground: var(--semantic-neutral-text);
-
-  --color-card: var(--semantic-surface-card);
-  --color-card-foreground: var(--semantic-neutral-text);
-
-  --color-primary: var(--semantic-primary-bg);
-  --color-primary-foreground: var(--semantic-primary-text-on-bg);
-
-  --color-secondary: var(--semantic-neutral-bg-muted);
-  --color-secondary-foreground: var(--semantic-neutral-text);
-
-  --color-accent: var(--semantic-neutral-bg-subtle);
-  --color-accent-foreground: var(--semantic-neutral-text);
-
-  --color-destructive: var(--semantic-danger-bg);
-  --color-destructive-foreground: var(--semantic-danger-text-on-bg);
-
-  --color-border: var(--semantic-neutral-border);
-  --color-input: var(--semantic-neutral-border);
-  --color-ring: var(--semantic-focus-ring);
-
-  /* Extended Mande tokens (beyond shadcn base) */
-  --color-primary-hover: var(--semantic-primary-bg-hover);
-  --color-destructive-hover: var(--semantic-danger-bg-hover);
-  --color-subtle: var(--semantic-neutral-bg-subtle);
-  --color-inverted-foreground: var(--semantic-neutral-text-inverted);
-
-  --color-danger: var(--semantic-danger-text);
-  --color-danger-border: var(--semantic-danger-border);
-  --color-danger-subtle: var(--semantic-danger-bg-subtle);
-
-  --color-accent-subtle: var(--semantic-accent-bg-subtle);
-  --color-accent-border: var(--semantic-accent-border);
-  --color-border-subtle: var(--semantic-neutral-border-subtle);
-  --color-border-strong: var(--semantic-neutral-border-strong);
-  --color-disabled: var(--semantic-disabled-bg);
-  --color-disabled-foreground: var(--semantic-disabled-text);
-  --color-border-disabled: var(--semantic-disabled-bg);
-  --color-text-tertiary: var(--semantic-neutral-text-muted);
-  --color-overlay: var(--semantic-surface-overlay);
-
-  /* Neutral alpha overlays (neutral-a4..a30) are static colors defined in the
-     @theme static block above — they must NOT be re-declared here. A self-
-     referential `--color-neutral-a8: var(--color-neutral-a8)` in @theme inline
-     suppresses the variable's emission to :root, leaving it undefined so every
-     `*-neutral-a8` utility falls back to black. They don't switch with dark
-     mode, so they belong only in @theme static. */
-
   --radius: 0.5rem;
-
-  --color-sidebar-ring: var(--sidebar-ring);
-
-  --color-sidebar-border: var(--sidebar-border);
-
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-
-  --color-sidebar-accent: var(--sidebar-accent);
-
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-
-  --color-sidebar-primary: var(--sidebar-primary);
-
-  --color-sidebar-foreground: var(--sidebar-foreground);
-
-  --color-sidebar: var(--sidebar);
 }
 
 /* --------------------------------------------------------

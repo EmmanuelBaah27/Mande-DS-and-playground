@@ -1,0 +1,1123 @@
+{
+  "color": {
+    "primitive": {
+      "$type": "color",
+      "$description": "Gesso base palettes in OKLCH: an achromatic neutral ramp and four status hues. Interface code never uses these directly: every color role and palette utility points at one of these shades. A product replaces these with its own brand values.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "block": "root",
+            "prefix": "primitive"
+          },
+          "title": "Color primitives",
+          "docs": {
+            "usage": "Raw shades that the roles and palette point at. Change these to give a product its own brand colors.",
+            "do": [
+              "Point a role or palette utility at a primitive.",
+              "Keep each ramp ordered from light to dark."
+            ],
+            "dont": [
+              "Use a primitive in a component.",
+              "Rename a step that a role points at."
+            ]
+          }
+        }
+      },
+      "neutral": {
+        "0": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.983,
+              0,
+              0
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.965,
+              0,
+              0
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.925,
+              0,
+              0
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.887,
+              0,
+              0
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.63,
+              0,
+              0
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.5,
+              0.012,
+              255
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.4,
+              0.01,
+              255
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.3,
+              0.008,
+              255
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.21,
+              0.005,
+              255
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.125,
+              0.003,
+              255
+            ]
+          }
+        },
+        "950": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.145,
+              0,
+              0
+            ]
+          }
+        },
+        "1000": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "$description": "The achromatic ramp, from white (0) to black (1000). Surfaces, text and borders point here.",
+        "white": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "a4": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.125,
+              0.003,
+              255
+            ],
+            "alpha": 0.04
+          }
+        },
+        "a8": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.125,
+              0.003,
+              255
+            ],
+            "alpha": 0.08
+          }
+        },
+        "a16": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.125,
+              0.003,
+              255
+            ],
+            "alpha": 0.16
+          }
+        },
+        "a20": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.125,
+              0.003,
+              255
+            ],
+            "alpha": 0.2
+          }
+        },
+        "a30": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.125,
+              0.003,
+              255
+            ],
+            "alpha": 0.3
+          }
+        }
+      },
+      "red": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.971,
+              0.026,
+              33
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.936,
+              0.058,
+              32
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.885,
+              0.108,
+              31
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.808,
+              0.162,
+              30
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.711,
+              0.215,
+              29
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.499,
+              0.233,
+              28
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.425,
+              0.198,
+              28
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.352,
+              0.164,
+              28
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.289,
+              0.134,
+              28
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.217,
+              0.101,
+              28
+            ]
+          }
+        },
+        "$description": "The red ramp, from lightest (50) to darkest (900). Destructive and error roles point here."
+      },
+      "amber": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.971,
+              0.014,
+              70
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.936,
+              0.032,
+              70
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.808,
+              0.099,
+              70
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.637,
+              0.16,
+              70
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.556,
+              0.154,
+              70
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.478,
+              0.131,
+              70
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.32,
+              0.08,
+              70
+            ]
+          }
+        },
+        "$description": "The amber ramp, from lightest (50) to darkest (900). The warning role points here."
+      },
+      "green": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.964,
+              0.028,
+              149
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.941,
+              0.048,
+              149
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.884,
+              0.097,
+              148
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.83,
+              0.14,
+              147
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.762,
+              0.189,
+              146
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.535,
+              0.172,
+              144
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.438,
+              0.138,
+              145
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.382,
+              0.096,
+              147
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.312,
+              0.06,
+              149
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.256,
+              0.036,
+              150
+            ]
+          }
+        },
+        "$description": "The green ramp, from lightest (50) to darkest (900). The success role points here."
+      },
+      "blue": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.966,
+              0.017,
+              248
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.914,
+              0.042,
+              247
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.816,
+              0.094,
+              247
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.753,
+              0.128,
+              248
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.675,
+              0.171,
+              251
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.583,
+              0.187,
+              255
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.522,
+              0.167,
+              254
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.445,
+              0.139,
+              254
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.348,
+              0.104,
+              253
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.239,
+              0.065,
+              249
+            ]
+          }
+        },
+        "$description": "The blue ramp, from lightest (50) to darkest (900). Charts point here."
+      },
+      "lime": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.985,
+              0.03,
+              122
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.965,
+              0.065,
+              121
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.94,
+              0.108,
+              121
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.92,
+              0.148,
+              120
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.905,
+              0.184,
+              119
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.89,
+              0.205,
+              119
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.74,
+              0.171,
+              119
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.59,
+              0.138,
+              118
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.44,
+              0.105,
+              118
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.3,
+              0.069,
+              118
+            ]
+          }
+        },
+        "$description": "Imported lime shades."
+      },
+      "teal": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.97,
+              0.017,
+              204
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.935,
+              0.038,
+              204
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.88,
+              0.066,
+              204
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.8,
+              0.094,
+              204
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.7,
+              0.102,
+              204
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.478,
+              0.097,
+              204
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.406,
+              0.083,
+              203
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.339,
+              0.068,
+              204
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.271,
+              0.055,
+              204
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.203,
+              0.037,
+              205
+            ]
+          }
+        },
+        "$description": "Imported teal shades."
+      },
+      "blush": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.966,
+              0.013,
+              339
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.934,
+              0.024,
+              346
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.876,
+              0.049,
+              346
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.809,
+              0.08,
+              344
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.754,
+              0.108,
+              345
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.69,
+              0.146,
+              345
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.586,
+              0.157,
+              345
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.47,
+              0.127,
+              344
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.364,
+              0.097,
+              345
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.247,
+              0.066,
+              345
+            ]
+          }
+        },
+        "$description": "Imported blush shades."
+      },
+      "orange": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.966,
+              0.017,
+              70
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.927,
+              0.039,
+              68
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.861,
+              0.079,
+              66
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.788,
+              0.131,
+              64
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.717,
+              0.192,
+              62
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.646,
+              0.21,
+              61
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.544,
+              0.177,
+              61
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.47,
+              0.15,
+              61
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.39,
+              0.118,
+              61
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.305,
+              0.084,
+              61
+            ]
+          }
+        },
+        "$description": "Imported orange shades."
+      },
+      "yellow": {
+        "50": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.987,
+              0.021,
+              95
+            ]
+          }
+        },
+        "100": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.962,
+              0.058,
+              96
+            ]
+          }
+        },
+        "200": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.924,
+              0.115,
+              96
+            ]
+          }
+        },
+        "300": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.879,
+              0.153,
+              92
+            ]
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.837,
+              0.164,
+              84
+            ]
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.744,
+              0.16,
+              70
+            ]
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.625,
+              0.147,
+              59
+            ]
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.5,
+              0.129,
+              50
+            ]
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.348,
+              0.087,
+              48
+            ]
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "oklch",
+            "components": [
+              0.254,
+              0.066,
+              46
+            ]
+          }
+        },
+        "$description": "Imported yellow shades."
+      }
+    }
+  }
+}

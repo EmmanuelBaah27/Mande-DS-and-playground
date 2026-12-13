@@ -9,7 +9,7 @@ interface EvidenceProps {
 export function UnlockSummary({ data }: EvidenceProps): React.ReactElement {
   return (
     <div className="flex flex-col gap-1.5">
-      <div className="flex items-center justify-between gap-5 rounded-6 bg-accent-subtle px-6 py-5 text-teal-900">
+      <div className="flex items-center justify-between gap-5 rounded-6 bg-teal-50 dark:bg-teal-900 px-6 py-5 text-teal-900">
         <h2 className="text-xlg-semibold">
           Help me unlock my career direction
         </h2>
@@ -60,7 +60,7 @@ export function TimeToRoleComparison({ data }: EvidenceProps): React.ReactElemen
       </div>
 
       <div className="relative grid grid-cols-1 gap-1 min-[360px]:grid-cols-2">
-        <div className="flex flex-col justify-between gap-6 rounded-t-4 bg-subtle px-6 py-5 min-[360px]:rounded-l-4 min-[360px]:rounded-tr-none">
+        <div className="flex flex-col justify-between gap-6 rounded-t-4 bg-accent px-6 py-5 min-[360px]:rounded-l-4 min-[360px]:rounded-tr-none">
           <p className="text-lg-medium text-foreground">
             Based on my readiness test and current job market conditions
           </p>
@@ -171,7 +171,7 @@ export function SponsorClosingAppeal({ data }: EvidenceProps): React.ReactElemen
         <p className="text-base-regular text-muted-foreground">{data.socialProof}</p>
       </div>
 
-      <div className="rounded-6 border border-border-subtle bg-subtle px-6 py-6">
+      <div className="rounded-6 border border-border-subtle bg-accent px-6 py-6">
         <blockquote className="text-H3-fixed text-foreground">
           {data.closingAppeal}
         </blockquote>

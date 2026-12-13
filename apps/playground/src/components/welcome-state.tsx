@@ -26,7 +26,7 @@ export function WelcomeState({
     curriculumProgress.lessonIndex >= curriculumProgress.totalLessons &&
     curriculumProgress.stepIndex >= curriculumProgress.totalSteps
       ? "text-success"
-      : "text-info"
+      : "text-blue-500 dark:text-blue-400"
 
   return (
     <div className="flex-1 flex flex-col min-h-0">
@@ -37,7 +37,7 @@ export function WelcomeState({
       >
         <div
           aria-hidden
-          className={`pointer-events-none absolute inset-x-0 top-0 z-10 h-12 bg-gradient-to-b from-subtle to-transparent transition-opacity duration-150 ${
+          className={`pointer-events-none absolute inset-x-0 top-0 z-10 h-12 bg-gradient-to-b from-accent to-transparent transition-opacity duration-150 ${
             showTopScrollFade ? "opacity-100" : "opacity-0"
           }`}
         />
@@ -55,7 +55,7 @@ export function WelcomeState({
                 <p className="text-small-regular text-muted-foreground">Pick up where you left off</p>
                 <button
                   onClick={() => onResumeSession(resumeSession.id)}
-                  className="w-full flex items-center gap-3 px-4 py-3 rounded-4 border border-disabled bg-card hover:border-border hover:shadow-sm transition-all text-left"
+                  className="w-full flex items-center gap-3 px-4 py-3 rounded-4 border border-neutral-200 dark:border-neutral-700 bg-card hover:border-border hover:shadow-sm transition-all text-left"
                 >
                   <div className={`shrink-0 ${resumeIconTone}`}>
                     <Icon name="IconCircleDashed" size={20} />

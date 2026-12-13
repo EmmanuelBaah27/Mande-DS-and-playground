@@ -641,7 +641,7 @@ function UnlockMethodRow({
     <button
       type="button"
       onClick={onClick}
-      className="flex items-center gap-3 rounded-4 border border-border bg-card px-4 py-3 text-left transition-colors hover:bg-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      className="flex items-center gap-3 rounded-4 border border-border bg-card px-4 py-3 text-left transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       <Icon name={icon} size={24} stroke="1.5" className="shrink-0 text-neutral-500" aria-hidden />
       <span className="flex min-w-0 flex-1 flex-col gap-0.5">

@@ -1,0 +1,75 @@
+{
+  "color": {
+    "palette": {
+      "$type": "color",
+      "$description": "Numbered shades as Tailwind utilities, such as bg-neutral-100. Choose a role for a color that follows the theme; choose a numbered shade only for an exact color that must not change with the theme.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "block": "theme-inline",
+            "prefix": "color"
+          },
+          "title": "Color palette",
+          "docs": {
+            "usage": "An exact shade that must stay the same in light and dark, such as a fixed swatch in a chart key.",
+            "do": [
+              "Prefer a color role. Use the palette only when the color must not change with the theme."
+            ],
+            "dont": [
+              "Use it for surfaces, text or borders that should follow the theme."
+            ],
+            "accessibility": "A palette color does not change in dark mode. Check its contrast in both themes."
+          }
+        }
+      },
+      "neutral": {
+        "$description": "Fixed neutral shades as utilities, such as bg-neutral-100.",
+        "$extends": "{color.primitive.neutral}"
+      },
+      "red": {
+        "$description": "Fixed red shades as utilities, such as text-red-600.",
+        "$extends": "{color.primitive.red}"
+      },
+      "amber": {
+        "$description": "Fixed amber shades as utilities, such as bg-amber-100.",
+        "$extends": "{color.primitive.amber}"
+      },
+      "green": {
+        "$description": "Fixed green shades as utilities, such as text-green-700.",
+        "$extends": "{color.primitive.green}"
+      },
+      "blue": {
+        "$description": "Fixed blue shades as utilities, such as bg-blue-50.",
+        "$extends": "{color.primitive.blue}"
+      },
+      "white": {
+        "$description": "Pure white that stays white in dark mode.",
+        "$value": "{color.primitive.neutral.0}"
+      },
+      "black": {
+        "$description": "Pure black that stays black in dark mode.",
+        "$value": "{color.primitive.neutral.1000}"
+      },
+      "lime": {
+        "$description": "Fixed lime shades as utilities, such as bg-lime-500.",
+        "$extends": "{color.primitive.lime}"
+      },
+      "teal": {
+        "$description": "Fixed teal shades as utilities, such as bg-teal-500.",
+        "$extends": "{color.primitive.teal}"
+      },
+      "blush": {
+        "$description": "Fixed blush shades as utilities, such as bg-blush-500.",
+        "$extends": "{color.primitive.blush}"
+      },
+      "orange": {
+        "$description": "Fixed orange shades as utilities, such as bg-orange-500.",
+        "$extends": "{color.primitive.orange}"
+      },
+      "yellow": {
+        "$description": "Fixed yellow shades as utilities, such as bg-yellow-500.",
+        "$extends": "{color.primitive.yellow}"
+      }
+    }
+  }
+}

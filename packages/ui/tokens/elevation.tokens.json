@@ -1,0 +1,262 @@
+{
+  "elevation": {
+    "$description": "Shadow scale. Soft shadows tinted from black; the dark theme deepens the tints so surfaces still separate.",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "root",
+          "prefix": "elevation"
+        },
+        "title": "Elevation",
+        "docs": {
+          "usage": "Shadow tints that the elevation steps use. Change these to make every shadow lighter or darker.",
+          "do": [
+            "Change a tint here to adjust every shadow that uses it."
+          ],
+          "dont": [
+            "Use a tint as a fill or text color."
+          ]
+        }
+      }
+    },
+    "tint-1": {
+      "$type": "color",
+      "$description": "Shadow tint for elevation step 1.",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 0.05
+      },
+      "$extensions": {
+        "dev.canon": {
+          "alphaOf": "{color.primitive.neutral.1000}"
+        }
+      }
+    },
+    "tint-2": {
+      "$type": "color",
+      "$description": "Shadow tint for elevation step 2.",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 0.08
+      },
+      "$extensions": {
+        "dev.canon": {
+          "alphaOf": "{color.primitive.neutral.1000}"
+        }
+      }
+    },
+    "tint-3": {
+      "$type": "color",
+      "$description": "Shadow tint for elevation step 3.",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 0.1
+      },
+      "$extensions": {
+        "dev.canon": {
+          "alphaOf": "{color.primitive.neutral.1000}"
+        }
+      }
+    },
+    "xs": {
+      "$type": "shadow",
+      "$description": "Barely lifted, such as a button or field.",
+      "$value": {
+        "color": "{elevation.tint-1}",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for something barely lifted, such as a button or field.",
+            "do": [
+              "Use through shadow-xs."
+            ],
+            "dont": [
+              "Use it for cards or dialogs."
+            ]
+          }
+        }
+      }
+    },
+    "sm": {
+      "$type": "shadow",
+      "$description": "Lifted off the page, such as a card.",
+      "$value": [
+        {
+          "color": "{elevation.tint-2}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 3,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "{elevation.tint-2}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 2,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -1,
+            "unit": "px"
+          }
+        }
+      ],
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for something lifted off the page, such as a card.",
+            "do": [
+              "Use through shadow-sm."
+            ],
+            "dont": [
+              "Use it for overlays."
+            ]
+          }
+        }
+      }
+    },
+    "lg": {
+      "$type": "shadow",
+      "$description": "Floating above the page, such as a dialog.",
+      "$value": [
+        {
+          "color": "{elevation.tint-3}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 10,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 15,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -3,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "{elevation.tint-3}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 4,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 6,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -4,
+            "unit": "px"
+          }
+        }
+      ],
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for something floating above the page, such as a dialog.",
+            "do": [
+              "Use through shadow-lg, with the popover role."
+            ],
+            "dont": [
+              "Use it for content in the page flow."
+            ]
+          }
+        }
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "$description": "Tailwind shadow utilities, such as shadow-sm. Each follows an elevation step.",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "theme-inline",
+          "prefix": "shadow"
+        },
+        "title": "Shadows",
+        "docs": {
+          "usage": "Tailwind shadow utilities, such as shadow-sm. Each follows the elevation step of the same name.",
+          "do": [
+            "Use shadow-xs on fields and buttons, shadow-sm on cards, shadow-lg on dialogs."
+          ],
+          "dont": [
+            "Write a raw box-shadow in a component.",
+            "Stack shadows to show more depth."
+          ]
+        }
+      }
+    },
+    "xs": {
+      "$description": "Tailwind shadow-xs. Follows elevation.xs.",
+      "$value": "{elevation.xs}"
+    },
+    "sm": {
+      "$description": "Tailwind shadow-sm. Follows elevation.sm.",
+      "$value": "{elevation.sm}"
+    },
+    "lg": {
+      "$description": "Tailwind shadow-lg. Follows elevation.lg.",
+      "$value": "{elevation.lg}"
+    }
+  }
+}

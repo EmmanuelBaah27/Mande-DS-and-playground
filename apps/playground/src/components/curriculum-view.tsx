@@ -28,16 +28,16 @@ function ModuleCard({
       className={cn(
         "flex flex-col gap-3 rounded-3 border bg-card p-5",
         isActive && "border-neutral-900 shadow-sm",
-        (isLocked || isCompleted) && "border-disabled",
+        (isLocked || isCompleted) && "border-neutral-200 dark:border-neutral-700",
       )}
     >
       <div className="flex items-center justify-between">
         <div
           className={cn(
             "flex h-9 w-9 items-center justify-center rounded-2",
-            isActive && "bg-neutral-900 text-inverted-foreground",
-            isLocked && "bg-muted text-disabled-foreground",
-            isCompleted && "bg-success-subtle text-success",
+            isActive && "bg-neutral-900 text-background",
+            isLocked && "bg-muted text-neutral-400 dark:text-neutral-500",
+            isCompleted && "bg-green-50 dark:bg-green-900 text-success",
           )}
         >
           <Icon
@@ -52,10 +52,10 @@ function ModuleCard({
 
       <div className="flex flex-col gap-1">
         <p className="text-small-medium text-tertiary uppercase tracking-wide">Module {index + 1}</p>
-        <h3 className={cn("text-base-semibold", isLocked ? "text-disabled-foreground" : "text-foreground")}>
+        <h3 className={cn("text-base-semibold", isLocked ? "text-neutral-400 dark:text-neutral-500" : "text-foreground")}>
           {module.label}
         </h3>
-        <p className={cn("text-small-regular mt-0.5", isLocked ? "text-disabled-foreground" : "text-muted-foreground")}>
+        <p className={cn("text-small-regular mt-0.5", isLocked ? "text-neutral-400 dark:text-neutral-500" : "text-muted-foreground")}>
           {module.description}
         </p>
       </div>

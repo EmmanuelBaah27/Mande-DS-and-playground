@@ -41,7 +41,7 @@ export const Default: Story = {
           </DropdownMenuItem>
         </DropdownMenuGroup>
         <DropdownMenuSeparator />
-        <DropdownMenuItem className="text-danger focus:text-danger">
+        <DropdownMenuItem className="text-destructive dark:text-red-400 focus:text-destructive dark:focus:text-red-400">
           Log out
           <DropdownMenuShortcut>⇧⌘Q</DropdownMenuShortcut>
         </DropdownMenuItem>
@@ -85,7 +85,7 @@ export const WithSearch: Story = {
             )}
           </DropdownMenuGroup>
           <DropdownMenuSeparator />
-          <DropdownMenuItem className="text-danger focus:text-danger">
+          <DropdownMenuItem className="text-destructive dark:text-red-400 focus:text-destructive dark:focus:text-red-400">
             Log out
             <DropdownMenuShortcut>⇧⌘Q</DropdownMenuShortcut>
           </DropdownMenuItem>

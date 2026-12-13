@@ -1,0 +1,321 @@
+{
+  "font": {
+    "$type": "fontFamily",
+    "$description": "The system font stacks, so Gesso needs no font package. A product swaps in its own families here.",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "theme-inline",
+          "prefix": "font"
+        },
+        "title": "Fonts"
+      }
+    },
+    "sans": {
+      "$description": "Interface text.",
+      "$value": [
+        "ui-sans-serif",
+        "system-ui",
+        "sans-serif"
+      ],
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for all interface text.",
+            "do": [
+              "Replace it with the product typeface when the brand has one."
+            ],
+            "dont": [
+              "Mix in another sans typeface."
+            ]
+          }
+        }
+      }
+    },
+    "heading": {
+      "$description": "Headings. Follows sans.",
+      "$value": "{font.sans}",
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for headings. It follows sans unless the brand has a display typeface.",
+            "do": [
+              "Point it at a display typeface for a brand that has one."
+            ],
+            "dont": [
+              "Use it for body text."
+            ]
+          }
+        }
+      }
+    },
+    "mono": {
+      "$description": "Code and measured data.",
+      "$value": [
+        "ui-monospace",
+        "SFMono-Regular",
+        "Menlo",
+        "monospace"
+      ],
+      "$extensions": {
+        "dev.canon": {
+          "docs": {
+            "usage": "Use for code, tokens and measured data such as IDs.",
+            "do": [
+              "Use for values people copy or compare."
+            ],
+            "dont": [
+              "Use for prose."
+            ]
+          }
+        }
+      }
+    }
+  },
+  "font-weight": {
+    "$type": "fontWeight",
+    "$description": "Three weights. Regular for body text, medium for labels and controls, semibold for titles.",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "theme-inline",
+          "prefix": "font-weight"
+        },
+        "title": "Font weights",
+        "docs": {
+          "usage": "Regular for body text, medium for labels and titles, semibold for strong emphasis.",
+          "do": [
+            "Use medium for dialog and card titles."
+          ],
+          "dont": [
+            "Use bold or a weight outside these three.",
+            "Use weight alone to show state."
+          ]
+        }
+      }
+    },
+    "regular": {
+      "$description": "Body text and descriptions.",
+      "$value": 400
+    },
+    "medium": {
+      "$description": "Labels, buttons and titles.",
+      "$value": 500
+    },
+    "semibold": {
+      "$description": "Strong emphasis, such as a page title.",
+      "$value": 600
+    }
+  },
+  "text": {
+    "$description": "Type scale. Each step sets a size and line height on the 4px baseline. Base interface text is 14px (text-sm).",
+    "$extensions": {
+      "dev.canon": {
+        "css": {
+          "block": "theme-inline",
+          "prefix": "text"
+        },
+        "title": "Text styles"
+      }
+    },
+    "xs": {
+      "$description": "Meta text and badges.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "separator": "--"
+          },
+          "docs": {
+            "usage": "Use for meta text and badges.",
+            "do": [
+              "Use for timestamps, counts and badge labels."
+            ],
+            "dont": [
+              "Use for body copy or anything people must read closely."
+            ],
+            "accessibility": "12px is the smallest size. Keep 4.5:1 contrast."
+          }
+        }
+      },
+      "$root": {
+        "$type": "dimension",
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        }
+      }
+    },
+    "sm": {
+      "$description": "Base interface text: controls, labels and body copy.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "separator": "--"
+          },
+          "docs": {
+            "usage": "The base interface size: controls, labels and body copy.",
+            "do": [
+              "Start here for interface text."
+            ],
+            "dont": [
+              "Go below it for text people must read."
+            ]
+          }
+        }
+      },
+      "$root": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        }
+      }
+    },
+    "base": {
+      "$description": "Reading text.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "separator": "--"
+          },
+          "docs": {
+            "usage": "Use for reading text, such as articles and long descriptions.",
+            "do": [
+              "Use for paragraphs longer than a few lines."
+            ],
+            "dont": [
+              "Use for controls and labels."
+            ]
+          }
+        }
+      },
+      "$root": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        }
+      }
+    },
+    "lg": {
+      "$description": "Card and dialog titles.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "separator": "--"
+          },
+          "docs": {
+            "usage": "Use for card and dialog titles.",
+            "do": [
+              "Pair with medium weight."
+            ],
+            "dont": [
+              "Use for page titles."
+            ]
+          }
+        }
+      },
+      "$root": {
+        "$type": "dimension",
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        }
+      }
+    },
+    "xl": {
+      "$description": "Section titles.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "separator": "--"
+          },
+          "docs": {
+            "usage": "Use for section titles on a page.",
+            "do": [
+              "Use one size per heading level."
+            ],
+            "dont": [
+              "Use for card titles."
+            ]
+          }
+        }
+      },
+      "$root": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        }
+      }
+    },
+    "2xl": {
+      "$description": "Page titles.",
+      "$extensions": {
+        "dev.canon": {
+          "css": {
+            "separator": "--"
+          },
+          "docs": {
+            "usage": "Use for the page title.",
+            "do": [
+              "Use once per page."
+            ],
+            "dont": [
+              "Use for section titles."
+            ]
+          }
+        }
+      },
+      "$root": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        }
+      }
+    }
+  }
+}

@@ -21,7 +21,7 @@ import {
  * primary text → text-foreground
  * supporting text → text-muted-foreground
  * lime CTA → Button primary (bg-primary / text-primary-foreground)
- * teal unlock surface → bg-accent-subtle; one-off copy → named teal palette
+ * teal unlock surface → bg-teal-50 dark:bg-teal-900; one-off copy → named teal palette
  * neutral hairline → border-border-subtle
  * desktop headline → text-H1
  * 24px card radius → rounded-6

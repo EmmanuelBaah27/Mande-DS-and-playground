@@ -47,27 +47,27 @@ const COLOR_STYLES: Record<BadgeColor, Record<BadgeAppearance, string>> = {
     outline: "bg-background border border-neutral-300 text-orange-700",
   },
   warning: {
-    subtle:  "bg-warning-subtle text-orange-700",
+    subtle:  "bg-orange-50 dark:bg-orange-900 text-orange-700",
     muted:   "bg-orange-100 text-orange-700",
     outline: "bg-background border border-neutral-300 text-orange-700",
   },
   success: {
-    subtle:  "bg-success-subtle text-green-700",
+    subtle:  "bg-green-50 dark:bg-green-900 text-green-700",
     muted:   "bg-green-100 text-green-700",
     outline: "bg-background border border-neutral-300 text-green-700",
   },
   info: {
-    subtle:  "bg-info-subtle text-blue-700",
+    subtle:  "bg-blue-50 dark:bg-blue-900 text-blue-700",
     muted:   "bg-blue-100 text-blue-700",
     outline: "bg-background border border-neutral-300 text-blue-700",
   },
   danger: {
-    subtle:  "bg-danger-subtle text-red-700",
+    subtle:  "bg-destructive-subtle text-red-700",
     muted:   "bg-red-100 text-red-700",
     outline: "bg-background border border-neutral-300 text-red-700",
   },
   accent: {
-    subtle:  "bg-accent-subtle text-teal-700",
+    subtle:  "bg-teal-50 dark:bg-teal-900 text-teal-700",
     muted:   "bg-teal-100 text-teal-700",
     outline: "bg-background border border-neutral-300 text-teal-700",
   },

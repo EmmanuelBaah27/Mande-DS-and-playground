@@ -47,7 +47,7 @@ const MOCK_WP_RESULT: WorkStyleLetter[] = ["A"]
 
 function AssessmentCardsPreview() {
   return (
-    <div className="min-h-dvh bg-subtle px-4 py-8">
+    <div className="min-h-dvh bg-accent px-4 py-8">
       <div className="w-full max-w-md mx-auto flex flex-col gap-6">
         <p className="text-small-semibold text-muted-foreground uppercase">Assessment card states</p>
 
