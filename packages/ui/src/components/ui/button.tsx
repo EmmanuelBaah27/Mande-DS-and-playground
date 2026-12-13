@@ -40,7 +40,7 @@ const buttonVariants = cva(
           "bg-background text-destructive dark:text-red-400 border border-red-300 dark:border-red-700",
           "hover:bg-destructive-subtle hover:text-destructive dark:hover:text-red-400 hover:border-red-300 dark:hover:border-red-700",
           "focus-visible:bg-destructive-subtle focus-visible:text-destructive dark:focus-visible:text-red-400 focus-visible:ring-ring",
-          "disabled:bg-background disabled:border-border-subtle disabled:text-neutral-400 dark:disabled:text-neutral-500",
+          "disabled:bg-background disabled:border-border-subtle dark:disabled:border-border-subtle disabled:text-neutral-400 dark:disabled:text-neutral-500",
         ],
         "tertiary-destructive": [
           "bg-transparent text-destructive dark:text-red-400",
