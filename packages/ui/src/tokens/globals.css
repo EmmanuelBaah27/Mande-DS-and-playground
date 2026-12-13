@@ -2,6 +2,9 @@
 
 @import "tw-animate-css";
 
+/* Color roles and palette come from Gesso's tokens (canon init, CAN-61). Edit tokens/, not these values. */
+@import "../tokens.css";
+
 /* ============================================================
    MANDE DESIGN SYSTEM — ALL TOKENS (SINGLE FILE)
    Colors in OKLCH, typography/spacing/radius in px
@@ -299,11 +302,9 @@
   --color-info-subtle: var(--semantic-info-bg-subtle);
   --color-info-border: var(--semantic-info-border);
 
-  --color-success: var(--semantic-success-text);
   --color-success-subtle: var(--semantic-success-bg-subtle);
   --color-success-border: var(--semantic-success-border);
 
-  --color-warning: var(--semantic-warning-text);
   --color-warning-subtle: var(--semantic-warning-bg-subtle);
   --color-warning-border: var(--semantic-warning-border);
 }
@@ -315,33 +316,14 @@
    bg-primary, text-foreground, border-border, etc.
    -------------------------------------------------------- */
 @theme inline {
-  --color-background: var(--semantic-neutral-bg);
-  --color-foreground: var(--semantic-neutral-text);
 
-  --color-muted: var(--semantic-neutral-bg-muted);
-  --color-muted-foreground: var(--semantic-neutral-text-secondary);
 
-  --color-popover: var(--semantic-surface-card);
-  --color-popover-foreground: var(--semantic-neutral-text);
 
-  --color-card: var(--semantic-surface-card);
-  --color-card-foreground: var(--semantic-neutral-text);
 
-  --color-primary: var(--semantic-primary-bg);
-  --color-primary-foreground: var(--semantic-primary-text-on-bg);
 
-  --color-secondary: var(--semantic-neutral-bg-muted);
-  --color-secondary-foreground: var(--semantic-neutral-text);
 
-  --color-accent: var(--semantic-neutral-bg-subtle);
-  --color-accent-foreground: var(--semantic-neutral-text);
 
-  --color-destructive: var(--semantic-danger-bg);
-  --color-destructive-foreground: var(--semantic-danger-text-on-bg);
 
-  --color-border: var(--semantic-neutral-border);
-  --color-input: var(--semantic-neutral-border);
-  --color-ring: var(--semantic-focus-ring);
 
   /* Extended Mande tokens (beyond shadcn base) */
   --color-primary-hover: var(--semantic-primary-bg-hover);
@@ -372,21 +354,13 @@
 
   --radius: 0.5rem;
 
-  --color-sidebar-ring: var(--sidebar-ring);
 
-  --color-sidebar-border: var(--sidebar-border);
 
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
 
-  --color-sidebar-accent: var(--sidebar-accent);
 
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
 
-  --color-sidebar-primary: var(--sidebar-primary);
 
-  --color-sidebar-foreground: var(--sidebar-foreground);
 
-  --color-sidebar: var(--sidebar);
 }
 
 /* --------------------------------------------------------
